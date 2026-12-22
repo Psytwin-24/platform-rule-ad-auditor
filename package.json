@@ -1,0 +1,29 @@
+{
+  "name": "platform-rule-ad-auditor",
+  "version": "1.0.0",
+  "description": "Deterministic policy-rule audit for ads and landing pages, with a citation-bound LLM prompt and verdict validation",
+  "type": "module",
+  "main": "src/logic.js",
+  "files": [
+    "src",
+    "tests",
+    "index.html",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "ad-policy",
+    "content-audit",
+    "llm",
+    "prompt-engineering",
+    "marketing"
+  ],
+  "author": "Safwan Khalid",
+  "license": "MIT"
+}
